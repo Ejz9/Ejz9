@@ -1,6 +1,6 @@
 # Hi, I'm Edward
 
-I am a Master's student studying Computer Science with a Cybersecurity Engineering emphasis at the University of Wisconsin-Whitewater.
+I hold a Master's degree in Computer Science with a Cybersecurity Engineering emphasis from the University of Wisconsin-Whitewater.
 
 My work focuses on full-stack development, secure infrastructure, and digital privacy. I have a passion for self-hosting and managing my own hardware.
 
@@ -10,7 +10,7 @@ My work focuses on full-stack development, secure infrastructure, and digital pr
 
 - **Languages:** Rust, Java, TypeScript, JavaScript, Python, SQL
 - **Web & Frameworks:** Vue.js, Nuxt, Tailwind CSS, HTML, Electron
-- **Infrastructure & DevOps:** Docker, Linux, Git, Azure, Google Cloud, Woodpecker CI, MongoDB, PostgresSQL
+- **Infrastructure & DevOps:** Docker, Linux, Git, Azure, Google Cloud, Woodpecker CI, MongoDB, PostgreSQL
 - **Tools:** VSCode, JetBrains Suite
 
 ---
@@ -18,7 +18,7 @@ My work focuses on full-stack development, secure infrastructure, and digital pr
 ### Featured Projects
 
 **[Torii](https://github.com/Ejz9/torii)**
-A Zero Trust eBPF Powered E2EE Gateway.
+An opinionated, identity-aware edge reverse proxy designed with zero trust security as an alternative to cloud deployments.
 - **Stack:** Rust, eBPF, Linux
 
 **[AI-Powered C2 Server](https://git.ztree.dev/uww-cs776-control-group-pub)** (Redirects to Forgejo)
